@@ -1,0 +1,180 @@
+/* Background with animated gradient (4 colors) */
+.main-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #c3ed60, #f8a188, #f78bd8, #a6c1ee);
+  background-size: 300% 300%;
+  animation: gradientFlow 12s ease infinite;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Card */
+.teacher-card {
+  max-width: 48rem;
+  border: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease-in-out;
+}
+
+.teacher-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Titles & Text */
+.title-text {
+  font-size: 3.89rem;
+  font-weight: 800;
+  color: #6a11cb;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+.subtitle-text {
+  font-size: 2.46rem;
+  font-weight: bold;
+  color: #6a11cb;
+}
+
+.card-message {
+  margin-top: 15px;
+  font-size: 1.34rem;
+  color: #333;
+}
+
+/* Gradient Button */
+.btn-gradient {
+  background: linear-gradient(90deg, #ff758c, #ff7eb3, #a18cd1);
+  color: white;
+  border: none;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+  transform: scale(1.08);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+.animated-text span {
+  opacity: 0;
+  display: inline-block;
+  animation: fadeInWord 0.6s forwards;
+}
+.animated-text span {
+  opacity: 0;
+  display: inline-block;
+  animation: fadeInWord 0.6s forwards;
+}
+
+/* Word-by-word delays */
+.animated-text span:nth-child(1)  { animation-delay: 0.2s; }
+.animated-text span:nth-child(2)  { animation-delay: 0.4s; }
+.animated-text span:nth-child(3)  { animation-delay: 0.6s; }
+.animated-text span:nth-child(4)  { animation-delay: 0.8s; }
+.animated-text span:nth-child(5)  { animation-delay: 1s; }
+.animated-text span:nth-child(6)  { animation-delay: 1.2s; }
+.animated-text span:nth-child(7)  { animation-delay: 1.4s; }
+.animated-text span:nth-child(8)  { animation-delay: 1.6s; }
+.animated-text span:nth-child(9)  { animation-delay: 1.8s; }
+.animated-text span:nth-child(10) { animation-delay: 2s; }
+.animated-text span:nth-child(11) { animation-delay: 2.2s; }
+.animated-text span:nth-child(12) { animation-delay: 2.4s; }
+.animated-text span:nth-child(13) { animation-delay: 2.6s; }
+.animated-text span:nth-child(14) { animation-delay: 2.8s; }
+.animated-text span:nth-child(15) { animation-delay: 3s; }
+.animated-text span:nth-child(16) { animation-delay: 3.2s; }
+.animated-text span:nth-child(17) { animation-delay: 3.4s; }
+.animated-text span:nth-child(18) { animation-delay: 3.6s; }
+.animated-text span:nth-child(19) { animation-delay: 3.8s; }
+.animated-text span:nth-child(20) { animation-delay: 4s; }
+.animated-text span:nth-child(21) { animation-delay: 4.2s; }
+.animated-text span:nth-child(22) { animation-delay: 4.4s; }
+.animated-text span:nth-child(23) { animation-delay: 4.6s; }
+.animated-text span:nth-child(24) { animation-delay: 4.8s; }
+.animated-text span:nth-child(25) { animation-delay: 5s; }
+.animated-text span:nth-child(26) { animation-delay: 5.2s; }
+.animated-text span:nth-child(27) { animation-delay: 5.4s; }
+.animated-text span:nth-child(28) { animation-delay: 5.6s; }
+.animated-text span:nth-child(29) { animation-delay: 5.8s; }
+.animated-text span:nth-child(30) { animation-delay: 6s; }
+.animated-text span:nth-child(31) { animation-delay: 6.2s; }
+.animated-text span:nth-child(32) { animation-delay: 6.4s; }
+.animated-text span:nth-child(33) { animation-delay: 6.6s; }
+.animated-text span:nth-child(34) { animation-delay: 6.8s; }
+.animated-text span:nth-child(35) { animation-delay: 7s; }
+.animated-text span:nth-child(36) { animation-delay: 7.2s; }
+.animated-text span:nth-child(37) { animation-delay: 7.4s; }
+.animated-text span:nth-child(38) { animation-delay: 7.6s; }
+.animated-text span:nth-child(39) { animation-delay: 7.8s; }
+.animated-text span:nth-child(40) { animation-delay: 8s; }
+.animated-text span:nth-child(41) { animation-delay: 8.2s; }
+.animated-text span:nth-child(42) { animation-delay: 8.4s; }
+.animated-text span:nth-child(43) { animation-delay: 8.6s; }
+.animated-text span:nth-child(44) { animation-delay: 8.8s; }
+.animated-text span:nth-child(45) { animation-delay: 9s; }
+.animated-text span:nth-child(46) { animation-delay: 9.2s; }
+.animated-text span:nth-child(47) { animation-delay: 9.4s; }
+.animated-text span:nth-child(48) { animation-delay: 9.6s; }
+.animated-text span:nth-child(49) { animation-delay: 9.8s; }
+.animated-text span:nth-child(50) { animation-delay: 10s; }
+.animated-text span:nth-child(51) { animation-delay: 10.2s; }
+.animated-text span:nth-child(52) { animation-delay: 10.4s; }
+.animated-text span:nth-child(53) { animation-delay: 10.6s; }
+.animated-text span:nth-child(54) { animation-delay: 10.8s; }
+.animated-text span:nth-child(55) { animation-delay: 11s; }
+.animated-text span:nth-child(56) { animation-delay: 11.2s; }
+.animated-text span:nth-child(57) { animation-delay: 11.4s; }
+.animated-text span:nth-child(58) { animation-delay: 11.6s; }
+.animated-text span:nth-child(59) { animation-delay: 11.8s; }
+.animated-text span:nth-child(60) { animation-delay: 12s; }
+.animated-text span:nth-child(61) { animation-delay: 12.2s; }
+.animated-text span:nth-child(62) { animation-delay: 12.4s; }
+.animated-text span:nth-child(63) { animation-delay: 12.6s; }
+
+@keyframes fadeInWord {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+/* Surprise Box */
+.surprise-box {
+  background: #b1c0cf;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+}
+
+.surprise-text {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* Icon Row */
+.icons-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.icon-red { color: #e63946; }
+.icon-gold { color: #f4a261; }
+.icon-blue { color: #3a86ff; }
+
+/* Footer */
+.footer-text {
+  color: white;
+  font-size: 1.36rem;
+  font-weight: 500;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
